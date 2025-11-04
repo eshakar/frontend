@@ -1,7 +1,7 @@
 import axios from "axios";
 import { getToken } from "./auth";
 
-const BASE_URL = import.meta.env.MODE === "development" ? "https://backend-swart-tau-89.vercel.app/api" : "/api";
+const BASE_URL = "https://backend-swart-tau-89.vercel.app/api";
 const api = axios.create({
   baseURL: BASE_URL
 });
